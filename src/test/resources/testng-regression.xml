@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="REST Assured Regression Suite" parallel="classes" thread-count="3" verbose="1">
+
+    <listeners>
+        <listener class-name="com.api.framework.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Auth API Tests">
+        <groups><run><include name="regression"/></run></groups>
+        <classes>
+            <class name="com.api.tests.AuthApiTest"/>
+        </classes>
+    </test>
+
+    <test name="User API Tests">
+        <groups><run><include name="regression"/></run></groups>
+        <classes>
+            <class name="com.api.tests.UserApiTest"/>
+        </classes>
+    </test>
+
+    <test name="Contract Tests">
+        <groups><run><include name="regression"/></run></groups>
+        <classes>
+            <class name="com.api.tests.ContractTest"/>
+        </classes>
+    </test>
+
+    <test name="End-to-End Workflow Tests">
+        <groups><run><include name="regression"/></run></groups>
+        <classes>
+            <class name="com.api.tests.EndToEndWorkflowTest"/>
+        </classes>
+    </test>
+
+</suite>

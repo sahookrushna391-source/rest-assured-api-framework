@@ -1,0 +1,23 @@
+# Maven
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+logs/*
+!logs/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Environment
+.env
+*.env

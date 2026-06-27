@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Create User Response",
+  "type": "object",
+  "required": ["id", "name", "job", "createdAt"],
+  "properties": {
+    "id":        { "type": "string", "minLength": 1 },
+    "name":      { "type": "string", "minLength": 1 },
+    "job":       { "type": "string", "minLength": 1 },
+    "createdAt": { "type": "string", "minLength": 1 }
+  }
+}
